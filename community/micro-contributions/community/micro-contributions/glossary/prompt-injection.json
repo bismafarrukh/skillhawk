@@ -1,0 +1,3 @@
+{
+  "term":"Prompt injection",
+  "definition":"Prompt injection is a security risk where an attacker embeds hidden or misleading instructions within input given to an AI system, tricking it into behaving in ways its developers or users did not intend."}
